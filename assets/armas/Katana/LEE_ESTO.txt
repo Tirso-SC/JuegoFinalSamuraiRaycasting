@@ -1,0 +1,9 @@
+Mete aquí la katana normal.
+
+Nombres esperados:
+katana0.png
+katana1.png
+...
+katana11.png
+
+katana0.png se usa como reposo. Al pulsar ESPACIO se recorren todos los frames.

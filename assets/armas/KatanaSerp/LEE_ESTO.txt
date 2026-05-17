@@ -1,0 +1,13 @@
+Mete aquí la katana reliquia / serpiente.
+
+Nombres esperados ataque normal:
+katana_serp_0.png
+katana_serp_1.png
+...
+katana_serp_6.png
+
+Nombres esperados animación de introducción:
+katana_serp_intro_0.png
+katana_serp_intro_1.png
+...
+katana_serp_intro_10.png

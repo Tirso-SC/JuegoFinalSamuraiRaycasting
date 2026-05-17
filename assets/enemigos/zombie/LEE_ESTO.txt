@@ -1,0 +1,17 @@
+Mete aquí los zombies.
+
+Nombres esperados:
+monster_zombies_walk0.png
+monster_zombies_walk1.png
+...
+monster_zombies_attack0.png
+monster_zombies_attack1.png
+...
+monster_zombies_dead0.png
+monster_zombies_dead1.png
+...
+
+También acepta:
+monsters_zombies0.png
+monsters_zombies1.png
+...

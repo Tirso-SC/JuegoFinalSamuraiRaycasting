@@ -1,0 +1,16 @@
+Mete aquí todas las texturas.
+
+Paredes:
+pared1.png
+pared2.png
+pared3.png
+o cualquier imagen que NO contenga 'suelo' ni 'puerta' en el nombre.
+
+Puertas:
+puerta.png
+
+Suelo:
+suelo_madera.png
+o cualquier imagen que contenga 'suelo' en el nombre.
+
+El motor carga automáticamente todo lo de esta carpeta.

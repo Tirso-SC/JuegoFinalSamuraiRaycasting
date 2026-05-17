@@ -1,0 +1,9 @@
+Mete aquí los frames del menú.
+
+Nombres esperados:
+VidFinal2_000.png
+VidFinal2_001.png
+...
+VidFinal2_010.png
+
+También vale cualquier .png/.jpg/.jpeg; se cargan ordenados por nombre.
